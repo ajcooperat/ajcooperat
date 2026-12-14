@@ -1,4 +1,4 @@
-### Ali Jdid
+### AJ
 
 I study business in Austria and spend most of my free time on video content, editing, and social media marketing. Outside of that, I like testing web tools and figuring out where AI actually makes sense in day-to-day business workflows.
 
