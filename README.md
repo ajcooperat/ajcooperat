@@ -1,11 +1,17 @@
 ### Ali Jdid
 
-Ich entwickle Python- und FastAPI-Tools aus Österreich, meist für konkrete Abläufe rund um digitale Produkte, Automatisierung und Compliance im DACH-Raum.
+I study business in Austria and spend most of my free time on video content, editing, and social media marketing. Outside of that, I like testing web tools and figuring out where AI actually makes sense in day-to-day business workflows.
 
-#### Aktuelles Projekt
+#### What I'm into
 
-**[DACH FastAPI Starter-Kit](https://github.com/ajcooperat/dach-fastapi-starter-kit-docs)** (erhältlich auf [Polar](https://buy.polar.sh/polar_cl_2Hi6bvlG0miGorPjPcPpk24Bz3rJsxpM9nrTc4MpAAb)): ein Python/FastAPI-Grundgerüst für digitale Produkte in Österreich und Deutschland. Darin stecken Webhook-Handler für Stripe, Polar und Lemon Squeezy, EU-VIES-UID-Prüfung, FAGG/UStG-Logik, zeitlich begrenzte Download-Tokens und eine WCAG-2.2-AA/BaFG-Audit-Pipeline mit 326 Pytest-Tests.
+- Video editing, short-form content, and AI-assisted editing workflows
+- Social media strategy and marketing
+- Web experiments and practical business use cases for AI
 
-#### Kontakt
+#### Side projects
 
-Fragen zu Projekten oder zum Starter-Kit beantworte ich per Mail an `alicooperat+fragen@gmail.com`.
+- [dach-fastapi-starter-kit-docs](https://github.com/ajcooperat/dach-fastapi-starter-kit-docs): a FastAPI starter kit I put together for fun as a side experiment around Austrian/DACH digital product checkouts. I'm not actively continuing it, so I packed it up as a finished download on [Polar](https://buy.polar.sh/polar_cl_2Hi6bvlG0miGorPjPcPpk24Bz3rJsxpM9nrTc4MpAAb).
+
+#### Contact
+
+`alicooperat+fragen@gmail.com`
