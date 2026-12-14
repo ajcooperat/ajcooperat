@@ -14,4 +14,4 @@ I study business in Austria and spend most of my free time on video content, edi
 
 #### Contact
 
-`alicooperat+fragen@gmail.com`
+`alicooperat+gh@gmail.com`
